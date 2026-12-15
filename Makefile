@@ -4,9 +4,17 @@
 current: target
 -include target.mk
 
+vim_session:
+	bash -ic "vmt index.md announce.md"
+
+Sources = Makefile README.md LICENSE.md TODO.md
+
+### Makestuff
+
 -include makestuff/perl.def
 
 ######################################################################
+
 ## Posting
 
 Ignore += .jekyll-cache
@@ -188,14 +196,9 @@ sb:
 
 ######################################################################
 
-vim_session:
-	bash -ic "vmt index.md announce.md"
-
-### Makestuff
-
-Sources += Makefile README.md LICENSE.md TODO.md
-
 Sources += content.mk
+
+msrepo = https://github.com/dushoff
 
 Makefile: makestuff/00.stamp
 makestuff/%.stamp: | makestuff
