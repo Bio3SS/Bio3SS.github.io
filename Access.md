@@ -7,7 +7,9 @@ I have no control over access to this course through the computer system (althou
 
 The course sometimes seems full, but you will probably get in if you keep trying.
 
+{% comment %}
 Don't worry if you don't have Avenue access yet; everything you need should be on [this site](/)
+{% endcomment %}
 
 # Waivers 
 
@@ -24,8 +26,7 @@ You must also acquire a copy of the Ecology textbook (Molles and Cahill).
 This is no longer available, and nobody was paying attention!
 {% endcomment %}
 
-If you would like a waiver, please [send an email to dushoff@mcmaster.ca](mailto:dushoff@mcmaster.ca),
-explaining which courses you have taken to meet these requirements and stating that you are willing to be personally responsible for learning concepts you may require from second-year ecology.  Please include your macid (that's the email address; you never need to send me your student number)
+If you would like a waiver, please [send an email to dushoff@mcmaster.ca](mailto:dushoff@mcmaster.ca), explaining which courses you have taken to meet these requirements and stating that you are willing to be personally responsible for learning concepts you may require from second-year ecology.  Please include your macid (that's the email address; you never need to send me your student number)
 {% comment %}
 You must email _after_ the opening date (not now!) because I want to be sure that you are still interested before I ask an administrator to process your waiver. 
 {% endcomment %}

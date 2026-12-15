@@ -196,8 +196,7 @@ sb:
 
 ######################################################################
 
-Sources += content.mk
-
+Ignore += makestuff
 msrepo = https://github.com/dushoff
 
 Makefile: makestuff/00.stamp
